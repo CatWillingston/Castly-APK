@@ -4,7 +4,7 @@ The official Android app for **[Castly](https://castlychess.web.app)** (formerly
 
 ## Features
 * **Play Your Way:** Challenge Stockfish bots, compete in online multiplayer, or play locally with a friend.
-* **Track Progress:** View your rating, win streak, match history, and global leaderboard stats.
+* **Track Progress:** View your rating, win streak, statistics, and global leaderboard stats.
 * **Custom Profiles:** Personalize your avatar and settings right inside the app.
 
 ## Download & Install
